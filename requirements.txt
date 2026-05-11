@@ -1,0 +1,14 @@
+streamlit==1.35.0
+google-generativeai==0.7.2
+firebase-admin==6.5.0
+google-api-python-client==2.131.0
+google-auth-httplib2==0.2.0
+google-auth-oauthlib==1.2.0
+requests==2.32.3
+fpdf2==2.7.9
+sendgrid==6.11.0
+pandas==2.2.2
+plotly==5.22.0
+python-dotenv==1.0.1
+python-dateutil==2.9.0
+pytz==2024.1

@@ -70,4 +70,4 @@ yarn-error.log*
 # =========================
 # Docker (optional local stuff)
 # =========================
-docker-compose.override.yml
+docker-compose.override.ymlserviceAccountKey.json
